@@ -1,8 +1,10 @@
-# Taskloom
+# taskloom-3
 
 **An autonomous agent that watches a project’s issue tracker and creates prioritized, ready‑to‑code tasks based on recent commits and PR discussions.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Issue trackers become noisy, with countless stale tickets that never get addressed.
+Developers waste time sifting through irrelevant or low‑priority issues.
+Prioritization is manual, leading to missed opportunities and delayed releases.
 
 ## Example
 
